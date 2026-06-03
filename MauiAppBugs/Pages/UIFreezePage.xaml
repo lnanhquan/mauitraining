@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppBugs.Pages.UIFreezePage"
+             Title="UIFreezePage">
+    
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                x:Name="StatusLabel"
+                Text="Ready"
+                FontSize="40"
+                HorizontalOptions="Center"/>
+
+            <Button
+                Text="Run (Bug)"
+                Clicked="RunBug_Clicked"/>
+
+            <Button
+                Text="Run"
+                Clicked="Run_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>

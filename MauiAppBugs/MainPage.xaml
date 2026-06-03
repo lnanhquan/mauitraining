@@ -18,7 +18,8 @@
                 Clicked="CrashUI_Clicked"/>
 
             <Button
-                Text="2. UI Freeze"/>
+                Text="2. UI Freeze"
+                Clicked="UIFreeze_Clicked"/>
 
             <Button
                 Text="3. Race Condition"/>
