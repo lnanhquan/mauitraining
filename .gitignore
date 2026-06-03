@@ -1,0 +1,22 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# MAUI / .NET
+*.db-wal
+*.db-shm
+
+# OS
+.DS_Store
+Thumbs.db
