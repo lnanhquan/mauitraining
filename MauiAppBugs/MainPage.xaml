@@ -22,7 +22,8 @@
                 Clicked="UIFreeze_Clicked"/>
 
             <Button
-                Text="3. Race Condition"/>
+                Text="3. Race Condition"
+                Clicked="RaceCondition_Clicked"/>
 
             <Button
                 Text="4. Event Memory Leak"/>

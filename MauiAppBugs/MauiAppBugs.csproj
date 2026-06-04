@@ -65,6 +65,9 @@
 	  <MauiXaml Update="Pages\CrashUIPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Pages\RaceConditionPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Pages\UIFreezePage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

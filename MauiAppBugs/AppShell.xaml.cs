@@ -10,6 +10,7 @@ namespace MauiAppBugs
 
             Routing.RegisterRoute("crashui", typeof(CrashUIPage));
             Routing.RegisterRoute("uifreeze", typeof(UIFreezePage));
+            Routing.RegisterRoute("racecondition", typeof(RaceConditionPage));
         }
     }
 }

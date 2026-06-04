@@ -22,6 +22,7 @@ public partial class UIFreezePage : ContentPage
         StatusLabel.Text = $"Done: {sum}";
     }
 
+    // Using async/await
     private async void Run_Clicked(object sender, EventArgs e)
     {
         StatusLabel.Text = "Processing...";
