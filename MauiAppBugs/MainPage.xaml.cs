@@ -22,6 +22,24 @@
         {
             await Shell.Current.GoToAsync("racecondition");
         }
+
+        private async void EventLeakBug_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync("eventleakbug");
+        }
+
+        private async void EventLeakFix_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync("eventleakfix");
+        }
+
+        private void ForceGC_Clicked(object sender, EventArgs e)
+        {
+            GC.Collect();
+            GC.WaitForPendingFinalizers();
+            GC.Collect();
+            System.Diagnostics.Debug.WriteLine("FORCE GC DONE");
+        }
     }
 
 }

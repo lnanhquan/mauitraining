@@ -1,4 +1,5 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using MauiAppBugs.Services;
+using Microsoft.Extensions.Logging;
 
 namespace MauiAppBugs
 {
@@ -18,6 +19,8 @@ namespace MauiAppBugs
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
+
+            builder.Services.AddSingleton<EventService>();
 
             return builder.Build();
         }

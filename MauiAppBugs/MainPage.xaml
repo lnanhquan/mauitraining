@@ -26,14 +26,23 @@
                 Clicked="RaceCondition_Clicked"/>
 
             <Button
-                Text="4. Event Memory Leak"/>
+                Text="4.1. Event Memory Leak (Bug)"
+                Clicked="EventLeakBug_Clicked"/>
+
+            <Button
+                Text="4.2. Event Memory Leak"
+                Clicked="EventLeakFix_Clicked"/>
 
             <Button
                 Text="5. Timer Memory Leak"/>
 
             <Button
                 Text="6. Singleton Memory Leak"/>
-            
+
+            <Button
+                Text="Force GC"
+                Clicked="ForceGC_Clicked"/>
+
         </VerticalStackLayout>
     </ScrollView>
 
