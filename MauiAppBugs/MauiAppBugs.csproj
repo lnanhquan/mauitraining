@@ -74,6 +74,12 @@
 	  <MauiXaml Update="Pages\RaceConditionPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Pages\SingletonLeakBugPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Pages\SingletonLeakFixPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Pages\TimerLeakBugPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

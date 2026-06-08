@@ -1,4 +1,5 @@
 using MauiAppBugs.Services;
+using System.Diagnostics;
 
 namespace MauiAppBugs.Pages;
 
@@ -33,10 +34,11 @@ public partial class EventLeakBugPage : ContentPage
     protected override void OnDisappearing()
     {
         // Did not unsubcribe from event
+        Debug.WriteLine("DID NOT UNSUBSCRIBE FROM EVENT");
     }
 
     ~EventLeakBugPage()
     {
-        System.Diagnostics.Debug.WriteLine("PAGE FINALIZED (GC COLLECTED)");
+        System.Diagnostics.Debug.WriteLine("EventLeakBugPage FINALIZED (GC COLLECTED)");
     }
 }

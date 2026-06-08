@@ -43,6 +43,16 @@
             await Shell.Current.GoToAsync("timerleakfix");
         }
 
+        private async void SingletonLeakBug_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync("singletonleakbug");
+        }
+
+        private async void SingletonLeakFix_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync("singletonleakfix");
+        }
+
         private void ForceGC_Clicked(object sender, EventArgs e)
         {
             GC.Collect();

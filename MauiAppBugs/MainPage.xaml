@@ -51,12 +51,24 @@
                 <Button
                     Grid.Column="1"
                     Text="5.2. Timer Memory Leak (Fixed)"
-                    Clicked="TimerLeakFix_Clicked"/>
+                    Clicked="SingletonLeakFix_Clicked"/>
 
             </Grid>
 
-            <Button
-                Text="6. Singleton Memory Leak"/>
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="10">
+
+                <Button
+                    Grid.Column="0"
+                    Text="6.1. Singleton Memory Leak (Bug)"
+                    Clicked="SingletonLeakBug_Clicked"/>
+
+                <Button
+                    Grid.Column="1"
+                    Text="6.2. Singleton Memory Leak (Fixed)"
+                    Clicked="SingletonLeakFix_Clicked"/>
+
+            </Grid>
 
             <Button
                 Text="Force GC"

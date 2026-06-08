@@ -15,6 +15,8 @@ namespace MauiAppBugs
             Routing.RegisterRoute("eventleakfix", typeof(EventLeakFixPage));
             Routing.RegisterRoute("timerleakbug", typeof(TimerLeakBugPage));
             Routing.RegisterRoute("timerleakfix", typeof(TimerLeakFixPage));
+            Routing.RegisterRoute("singletonleakbug", typeof(SingletonLeakBugPage));
+            Routing.RegisterRoute("singletonleakfix", typeof(SingletonLeakFixPage));
         }
     }
 }

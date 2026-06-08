@@ -28,5 +28,6 @@ public partial class TimerLeakBugPage : ContentPage
     protected override void OnDisappearing()
     {
         // Did not dispose timer
+        Debug.WriteLine("DID NOT DISPOSE TIMER");
     }
 }
