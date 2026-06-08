@@ -13,6 +13,8 @@ namespace MauiAppBugs
             Routing.RegisterRoute("racecondition", typeof(RaceConditionPage));
             Routing.RegisterRoute("eventleakbug", typeof(EventLeakBugPage));
             Routing.RegisterRoute("eventleakfix", typeof(EventLeakFixPage));
+            Routing.RegisterRoute("timerleakbug", typeof(TimerLeakBugPage));
+            Routing.RegisterRoute("timerleakfix", typeof(TimerLeakFixPage));
         }
     }
 }

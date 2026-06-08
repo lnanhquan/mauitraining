@@ -42,6 +42,6 @@ public partial class EventLeakFixPage : ContentPage
 
     ~EventLeakFixPage()
     {
-        System.Diagnostics.Debug.WriteLine("PAGE FINALIZED (GC COLLECTED)");
+        System.Diagnostics.Debug.WriteLine("EventLeakFixPage FINALIZED (GC COLLECTED)");
     }
 }

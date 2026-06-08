@@ -25,23 +25,43 @@
                 Text="3. Race Condition"
                 Clicked="RaceCondition_Clicked"/>
 
-            <Button
-                Text="4.1. Event Memory Leak (Bug)"
-                Clicked="EventLeakBug_Clicked"/>
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="10">
 
-            <Button
-                Text="4.2. Event Memory Leak"
-                Clicked="EventLeakFix_Clicked"/>
+                <Button
+                    Grid.Column="0"
+                    Text="4.1. Event Memory Leak (Bug)"
+                    Clicked="EventLeakBug_Clicked" />
 
-            <Button
-                Text="5. Timer Memory Leak"/>
+                <Button
+                    Grid.Column="1"
+                    Text="4.2. Event Memory Leak (Fixed)"
+                    Clicked="EventLeakFix_Clicked" />
+                
+            </Grid>
+
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="10">
+
+                <Button
+                    Grid.Column="0"
+                    Text="5.1. Timer Memory Leak (Bug)"
+                    Clicked="TimerLeakBug_Clicked"/>
+
+                <Button
+                    Grid.Column="1"
+                    Text="5.2. Timer Memory Leak (Fixed)"
+                    Clicked="TimerLeakFix_Clicked"/>
+
+            </Grid>
 
             <Button
                 Text="6. Singleton Memory Leak"/>
 
             <Button
                 Text="Force GC"
-                Clicked="ForceGC_Clicked"/>
+                Clicked="ForceGC_Clicked"
+                BackgroundColor="DarkRed"/>
 
         </VerticalStackLayout>
     </ScrollView>

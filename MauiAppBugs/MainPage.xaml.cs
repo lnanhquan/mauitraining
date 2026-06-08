@@ -33,6 +33,16 @@
             await Shell.Current.GoToAsync("eventleakfix");
         }
 
+        private async void TimerLeakBug_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync("timerleakbug");
+        }
+
+        private async void TimerLeakFix_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync("timerleakfix");
+        }
+
         private void ForceGC_Clicked(object sender, EventArgs e)
         {
             GC.Collect();
